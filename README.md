@@ -8,6 +8,10 @@ A Python application to automate battery discharge scheduling for Deye hybrid in
 
 ![Web Interface](screenshot.png)
 
+## Deprecated
+
+No longer maintained since Deye Cloud App now supports this since Apr 2026.
+
 ## Background
 
 This project was built for **AC-coupled Deye hybrid inverter setups** where solar input comes from a separate inverter.
